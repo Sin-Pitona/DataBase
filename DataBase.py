@@ -1910,5 +1910,4 @@ for y in range(21):
 #start_title2 = ttk.Label(start_root, text = "Ковригин Данил", font = 'Arial, 16')
 #start_title2.place(relx = .5, rely = .9, anchor = CENTER)
 
-
 root.mainloop()
